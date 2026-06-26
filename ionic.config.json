@@ -1,0 +1,7 @@
+{
+  "name": "estacoes-meteorologicas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

@@ -1,0 +1,70 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ estacao?.nome }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div *ngIf="estacao">
+
+    <!-- Timestamp -->
+    <ion-card>
+      <ion-card-header>
+        <ion-card-subtitle>RTC</ion-card-subtitle>
+        <ion-card-title>🕐 Última Leitura</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <h1 class="valor timestamp">{{ estacao.dados.timestamp }}</h1>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Temperatura -->
+    <ion-card>
+      <ion-card-header>
+        <ion-card-subtitle>BMP280</ion-card-subtitle>
+        <ion-card-title>🌡️ Temperatura</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <h1 class="valor">{{ estacao.dados.temperatura }}°C</h1>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Umidade -->
+    <ion-card>
+      <ion-card-header>
+        <ion-card-subtitle>HTU21DF</ion-card-subtitle>
+        <ion-card-title>💧 Umidade</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <h1 class="valor">{{ estacao.dados.umidade }}%</h1>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Pressão -->
+    <ion-card>
+      <ion-card-header>
+        <ion-card-subtitle>BMP280</ion-card-subtitle>
+        <ion-card-title>🔵 Pressão</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <h1 class="valor">{{ estacao.dados.pressao }} hPa</h1>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Altitude -->
+    <ion-card>
+      <ion-card-header>
+        <ion-card-subtitle>BMP280</ion-card-subtitle>
+        <ion-card-title>⛰️ Altitude</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <h1 class="valor">{{ estacao.dados.altitude }} m</h1>
+      </ion-card-content>
+    </ion-card>
+  </div>
+
+</ion-content>

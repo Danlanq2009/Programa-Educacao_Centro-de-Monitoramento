@@ -1,0 +1,36 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Centro de Monitoramento</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="boas-vindas">
+    <h2>Bem-vindo! 👋</h2>
+    <p>Selecione uma estação para ver os dados</p>
+  </div>
+
+  <h3>Estações Disponíveis</h3>
+
+  <ion-list>
+    <ion-item
+      *ngFor="let estacao of estacoes"
+      [button]="estacao.online"
+      (click)="abrirDashboard(estacao)"
+      [disabled]="!estacao.online">
+
+      <ion-icon
+        slot="start"
+        [name]="estacao.online ? 'wifi' : 'wifi-outline'"
+        [color]="estacao.online ? 'success' : 'medium'">
+      </ion-icon>
+
+      <ion-label>
+        <h2>{{ estacao.nome }}</h2>
+        <p>{{ estacao.online ? 'Online' : 'Offline' }}</p>
+      </ion-label>
+
+      <ion-badge slot="end" [color]="estacao.online ? 'success' : 'medium'">
+        {{ estacao.online ? 'Online' : 'Offline' }}
+      </ion-badge>
