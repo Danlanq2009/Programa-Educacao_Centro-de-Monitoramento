@@ -14,7 +14,7 @@ Ao clicar em uma estação qualquer (que esteja ativa de preferência) teremos o
   - Última Leitura (RTC) : Mostra a última data e horário em que foi lido os dados da Estação.
   - Temperatura (BMP280): Mostra a última temperatura (em C°) coletada pela Estação.
   - Pressão (BMP280): Mostra o último nivel de pressão (em hPa) coletado pela Estação.
-  - Altitude (BMP280): Mostra o último nivel de altidude (em Metros) colatado pela Estação.
+  - Altitude (BMP280): Mostra o último nivel de altidude (em Metros) coletado pela Estação.
   - Umidade (HTU21DF): Mostra a última porcentagem (%) coletada pela Estação.
     
   
