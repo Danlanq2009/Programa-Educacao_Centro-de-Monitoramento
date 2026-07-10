@@ -7,5 +7,10 @@ import { Component } from '@angular/core';
   standalone: false,
 })
 export class AppComponent {
-  constructor() {}
+  constructor() {
+    const salvo = localStorage.getItem('temaEscuro');
+    if (salvo === 'true') {
+      document.documentElement.classList.add('ion-palette-dark');
+    }
+  }
 }

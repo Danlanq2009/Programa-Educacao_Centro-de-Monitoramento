@@ -17,12 +17,11 @@ export class ConfiguracoesPage {
   }
 
   alternarTema() {
-    this.temaEscuro = !this.temaEscuro;
-    localStorage.setItem('temaEscuro', String(this.temaEscuro));
     this.aplicarTema(this.temaEscuro);
+    localStorage.setItem('temaEscuro', String(this.temaEscuro));
   }
 
   aplicarTema(escuro: boolean) {
-    document.body.classList.toggle('dark', escuro);
+    document.documentElement.classList.toggle('ion-palette-dark', escuro);
   }
 }
